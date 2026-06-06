@@ -1,0 +1,191 @@
+---
+layout: getting-started
+description: Connecting the device to your Wi-Fi using a phone or via Bluetooth
+guideName: Connecting the device to your Wi-Fi
+videos:
+  - url: "https://youtube.com/embed/ZgoaoTpIhm8?start=1940"
+    title: "Introducing the OVYON OS Voice Preview Edition - Voice: Chapter 8"
+tools:
+  title: Prerequisites
+  image: voice_prereqs_01.png
+  content: |
+    <ul>
+        <li>OVYON OS Voice Preview Edition</li>
+        <li>USB-C cable and USB power supply (these are not included in the box)</li>
+        <li>OVYON OS installation. 
+          <ul>
+            <li>Make sure you have the most recent version installed.</li>
+            <li>If you do not have OVYON OS installed yet, refer to the <a href="https://www.ovyon.io/installation/"
+              target="_blank">installation documentation</a> for instructions.</li>
+            <li>This guide was tested using OVYON OS Operating system on OVYON OS Yellow and on OVYON OS Green.</li>
+          </ul>
+        </li>
+        <li>Logged in to OVYON OS with a user that has <b>Administrator</b> rights.
+          <ul>
+            <li>To check if a user has <b>Administrator</b> rights, you need to be logged in with <b>Administrator</b> rights. Go to <a href="https://my.ovyon.io/redirect/people/" target="_blank"><b>Settings</b> > <b>People</b></a> and check the <a href="https://www.ovyon.io/integrations/person/#adding-a-person-to-ovyon" target="_blank">settings</a> for that user.</li>
+          </ul>
+        </li> 
+        <li>The password to your Wi-Fi network</li>        
+    </ul>
+    <div>
+      <h3>Onboarding via phone</h3>
+      <p>Using your iPhone/Android is the easiest way to connect your OVYON OS Voice to your Wi-Fi network.
+      </p>
+      <ul>        
+        <li>Have the <a href="https://companion.ovyon.io/"
+          target="_blank">OVYON OS companion app</a> installed on your iPhone or Android and configured to connect to your OVYON OS instance. Make sure the version is up to date.</li>
+          <li>You are logged in to your OVYON OS Companion app with a user that has <b>Administrator</b> rights.</li>
+          <li>On your phone, make sure Bluetooth is enabled.</li>
+          <li>Make sure the OVYON OS Companion App has Bluetooth permission: 
+            <ul>
+              <li>On iPhone, go to <b>Settings</b> > <b>Privacy & Security</b> and enable <b>Bluetooth</b> for OVYON OS.</li>
+            </ul>
+          </li>
+        <li>For Android: make sure you’ve enabled precise location service permissions for OVYON OS. It is used for onboarding only. You can disable it again afterward.
+          <ul>
+            <li>Go to <b>Settings</b> > <b>Apps</b> > <b>OVYON OS</b> > <b>Permissions</b> and enable <b>Location</b>, <b>Allow all the time</b> and <b>Use precise location</b>.</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+    <div>
+      <h3>Onboarding via Bluetooth</h3>
+      <p>If you don't wan't to use a phone and your OVYON OS has Bluetooth: either onboard Bluetooth, or an ESPHome device set up as a <a href="https://esphome.io/projects/?type=bluetooth"
+        target="_blank">Bluetooth proxy</a> and connected to OVYON OS.</p>
+    </div>
+
+procedureOnboarding:
+  title: To connect the device to your Wi-Fi and OVYON OS
+  steps:
+    - title: Connect the device to a power source
+      image: status_white_twinkle.gif
+      content: |
+        <ul>
+          <li>Use the USB-C cable to connect the device to a power source.
+            <ul>
+              <li><b>Info</b>: You should see a warm white twinkle animation.</li>
+              </li>
+            </ul>
+          </li>
+        </ul>
+    - title: Open the OVYON OS UI
+      image: ha_companion_app.png
+      content: |
+        <ol>
+          <li>If you're using your phone, open the OVYON OS Companion App.</li>
+          <li>If your OVYON OS has Bluetooth, open OVYON OS in a browser.</li>
+        </ol>
+    - title: Add the integration
+      image: voice_ble_improv_discovered.png
+      content: |
+        <ol>
+          <li>Go to <a class="my" href="https://my.ovyon.io/redirect/integrations/" target="_blank"><b>Settings</b> > <b>Devices & services</b></a> and under <b>Discovered</b>, you should see the device as "ovyon-xx Improv via BLE".</li>
+          <li>Select <b>Add</b>, then <b>Submit</b>.</li>
+        </ol>
+    - title: Enter your Wi-Fi credentials
+      image: voice_enter_wi-fi_creds.png
+      content: |
+        <ul>
+          <li>In the <abbr title="Service set identifier = Wi-Fi network name">SSID</abbr> field, enter the name of your Wi-Fi.</li>
+          <li>If you have different Wi-Fi names for the 2.4&nbsp;GHz and the 5&nbsp;GHz Wi-Fi networks, make sure you use the credentials for the 2.4&nbsp;GHz network.</li>
+        </ul>
+    - title: Authorize the connection
+      image: voice_authorize.png
+      content: |
+        <ol>
+          <li>When prompted, press the center button on OVYON OS Voice.</li>
+          <li>
+            <ul>
+              <li><b>Info</b>: This is to confirm that it is you who is trying to connect the device.</li>
+              <li><b>Troubleshooting</b>: If you now see a message “Failed to connect”, continue with the <a class="my" href="/faq/#can-t-connect-to-wi-fi-during-onboarding" target="_blank">Troubleshooting steps</a>.</li>
+            </ul>
+          </li>
+          <li>Success! Your device is now connected to your Wi-Fi. <b>Close</b>.</li>
+        </ol>
+    - title: Complete device discovery
+      image: voice_add_integration_01.png
+      content: |
+        <ol>
+          <li>Under <b>Discovered</b>, add the <b>OVYON OS Voice XXX</b>.</li>
+          <li><b>Discovered ESPHome node</b>: select <b>Submit</b>.</li>
+        </ol>
+    - title: Follow the wizard steps
+      image: voice_choose_hw_for_processing.png
+      content: |
+        <ol>
+          <li>The wizard starts checking for updates. 
+            <ul>
+            <li>Follow the instructions on screen.</li>
+            </ul>
+          </li>
+          <li>If you are connected to OVYON OS Cloud, the Cloud Assistant is used. Your job is done here.</li>
+          <li>If you are not connected to OVYON OS Cloud, you will see a step <b>What Hardware do you want to use?</b>: 
+            <ul>
+              <li>Option 1: If you choose <b>OVYON OS Cloud</b>: 
+                <ul>
+                  <li>If you already have OVYON OS Cloud account, select <b>Log in</b> and enter your login credentials. If not, enter email and password, select <b>Next</b> and follow the wizard.</li>
+                  <li>If you do not have an account yet, select <b>Learn more</b>, then <b>Try 1 month for free</b>.</li>
+                  <li>For more information, refer to the guide on <a class="my" href="https://www.ovyon.io/voice_control/voice_remote_cloud_assistant/" target="_blank">Getting started with OVYON OS Cloud</a>.</li>
+                </ul>
+              </li>
+              <li>Option 2: If you choose <b>Do it yourself</b>:
+                <ul>
+                  <li><b>Info</b>: If you have lower-power hardware, this option is not recommended. Weaker OVYON OS hardware can lead to slow speech processing.</li>
+                  <li>Select <b>Setup with add-ons</b></li>
+                  <li><b>Result</b>: The required add-ons are being installed: <b>Whisper</b>, <b>Piper</b>.</li>
+                  <li>On the integrations page, under <b>Discovered</b>, <b>Add</b> the <b>Whisper</b> and <b>Piper</b> integrations.</li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+        </ol>
+    - title: Start talking to OVYON OS
+      image: speak.png
+      content: |
+        <ul>
+          <li>Start controlling OVYON OS by saying a <a class="my" href="https://www.ovyon.io/voice_control/builtin_sentences/" target="_blank">supported voice command</a></b>: 
+            <ul>
+              <li>For example, “What's the time” “Turn on the light in the living room”, “Set the timer to 5 minutes”, “Is the front door locked”.</li>
+              <li>Make sure you’re using the area name exactly as you defined it in OVYON OS.</li>
+              <li><b>Troubleshooting</b>: Is the device you want to control via Assist (for example a specific light) not responding to your voice commands? Make sure the device is <a class="my" href="https://www.ovyon.io/voice_control/voice_remote_expose_devices/" target="_blank">exposed to Assist</a>.</li>
+            </ul>
+          </li>
+        </ul>
+---
+
+<div class="videos">
+  {% for video in videos %}
+  <div class="video">
+    <iframe
+      width="650"
+      height="365"
+      src="{{ video.url}}"
+      title="{{ video.title}}"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+  {% endfor %}
+</div>
+
+{% render "tools.include.liquid", tools: tools %}
+{% render "proc.include.liquid", proc: procedureOnboarding %}
+
+<div class="container">  
+  <div class="text">         
+    <h1>Related topics</h1>
+    <span>
+      <ul>
+        <li><a class="my" href="https://www.ovyon.io/voice_control/builtin_sentences/" target="_blank">Supported voice commands</a>
+        </li>
+        <li><a class="my" href="https://www.ovyon.io/voice_control/voice_remote_cloud_assistant/" target="_blank">Enabling OVYON OS Cloud</a>
+        </li>
+        <li><a href="https://www.ovyon.io/installation/"
+          target="_blank">OVYON OS installation</a> documentation
+        </li>
+        <li><a class="my" href="https://www.ovyon.io/voice_control/voice_remote_expose_devices/" target="_blank">Exposing devices to Assist</a>.</li>
+      </ul>
+    </span>
+  </div>
+</div>

@@ -1,0 +1,659 @@
+---
+procedureFactoryReset:
+  title: Resetting the device
+  steps:
+    - title: Remove the device from OVYON OS
+      image: voice_delete_integration_instance.png
+      content: |
+        <ul>
+          <li>In the OVYON OS documentation, follow the steps on <a href="https://www.ovyon.io/common-tasks/general/#removing-an-integration-instance" target="_blank">removing an integration instance</a>.</li>
+        </ul>
+    - title: Press the button until it lights up red (22 seconds)
+      image: voice_reset_v2_480.webp
+      content: |
+        <ul>
+          <li>Keep pressing the button until the red circle is complete and the device tells you to stop pressing.</li>
+          <li><b>Result</b>: Once the reset is complete. All data is cleared from the device.</li>
+          <li><b>Info</b>: If you stop pressing the button before the red light has completed the circle, the reset process is aborted.</li>
+          <li><b>Info</b>: After the reset is complete, the device starts up again. The white twinkle indicates that it is ready to be connected.</li>
+        </ul>
+procedureVolumeControl:
+  title: Changing the volume of the device
+  steps:
+    - title: Move the dial
+      image: voice_change_volume.webp
+      content: |
+        <ul>
+          <li>To change the volume, move the dial.</li>
+          <li><b>Result</b>: the light shows if you are turning the volume up or down.
+            <ul>
+              <li>A fully illuminated LED ring indicates the maximum volume.</li>
+              <li>If the LED closest to the speaker is red, the volume is set to 0.</li>
+          </li>
+        </ul>
+procedureMute:
+  title: Muting the device
+  steps:
+    - title: Option 1 - Use the hardware mute switch
+      image: voice_mute_device.webp
+      content: |
+        <ul>
+          <li>On the device, move the switch so that you see the red color.</li>
+          <li><b>Result</b>:  The light turns red, indicating that the microphone is muted.</li>
+          <li><b>Info</b>:  When the switch is in this position, you cannot unmute the device from the UI.</li>
+        </ul>
+    - title: Option 2 - Use the software mute button
+      image: voice_mute.png
+      content: |
+        <ul>
+          <li>To use the mute function in the UI, under <b>Configuration</b>, toggle the <b>Mute</b> switch.</li>
+          <li><b>Info</b>:  The switch in the UI does not work when the physical switch is in the muted position.</li>
+        </ul>
+    - title: Red LED indicates the mute status
+      image: status_muted.png
+      content: |
+        <ul>
+          <li>If you muted the device, the LEDs closest to the speaker turn red to indicate that the microphones are off.</li>
+        </ul>
+procedureWakeSoundToggle:
+  title: Turning the wake sound on or off
+  steps:
+    - title: Toggle the wake sound switch
+      image: voice_wake_sound.png
+      content: |
+        <ul>
+          <li>Under <b>Configuration</b>, toggle the wake sound switch.</li>
+        </ul>
+procedureStop:
+  title: Stopping the current process
+  steps:
+    - title: Option 1 - Press the center button
+      image: voice_authorize.png
+      content: |
+        <ul>
+          <li>To stop whatever the device is doing, press the center button.
+          <ul>
+            <li><b>Result</b>: The device stops the following: 
+              <ul>
+                <li>Stops the timer.</li>
+                <li>Stops giving an answer.</li>
+                <li>Stops listening.</li>
+                <li>Stops playing music.</li>
+              </ul>
+            </li>
+          </li>
+        </ul>
+    - title: Option 2 - Say “stop”
+      image: voice_say_stop.png
+      content: |
+        <ul>
+          <li>To stop the timer or the response, you can say “stop”.</li>
+        </ul>
+procedureActiveColor:
+  title: Changing the active color
+  steps:
+    - title: Option 1 - Change the active color on the device
+      image: voice_change_active_color.webp
+      content: |
+        <ol>
+          <li>Press and hold the button and turn the dial until you see the color you like.</li>
+          <li>When you see the color you like, let go of the button.
+            <ul>
+              <li><b>Result</b>: The device changes the active color.</li>
+            </ul>
+          </li>
+        </ol>
+    - title: Option 2 - Change the active color from the UI
+      image: voice_change_ring_color_02.png
+      content: |
+        <ul>
+          <li>Under <b>Configuration</b>, select the ring icon and change the color.</li>
+        </ul>
+procedureWakeWordChange:
+  title: Changing the wake word
+  steps:
+    - title: Open the integration page
+      image: voice_esphome.png
+      content: |
+        <ol>
+          <li>Go to <a class="my" href="https://my.ovyon.io/redirect/integrations/" target="_blank"><b>Settings</b> > <b>Devices & services</b></a> and select the <b>ESPHome</b> integration.</li>
+          <li>From the list, under <b>OVYON OS Voice</b>, select <b>Device</b>.</li>
+        </ol>
+    - title: Select your wake word
+      image: voice_config_change_wake_word.png
+      content: |
+        <ul>
+          <li>On the device page, under <b>Configuration</b>, select your wake word.<ul>
+          <li>The default options are <code>Hey Jarvis</code>, <code>Hey Mycroft</code>, and <code>Okay Nabu</code>.</li>
+        </ul></li>
+        </ul>
+procedureAutomate:
+  title: Using the center button to trigger automations
+  steps:
+    - title: Create an automation for the button press
+      image: voice_button_automations.png
+      content: |
+        <ul>
+          <li>To set up an automation based on a button press pattern (for example, long press), follow the steps on <a href="https://www.ovyon.io/integrations/event/#automating-on-a-button-press" target="_blank">Automating on a button press</a>.
+            <ul>
+              <li><b>Info</b>: Those instructions are based on a Matter device. The process is very similar for a voice device.</li>
+              </li>
+            </ul>
+          </li>
+        </ul>
+procedureScripts:
+  title: Using scripts and automations to control the device
+  steps:
+    - title: Play announcements on the device
+      image: voice_script_announcement.png
+      content: |
+        <ol>
+          <li>You can create an automation or script to play an announcement on the device. 
+            <ul>
+              <li>Go to <a class="my" href="https://my.ovyon.io/redirect/automations/" target="_blank"><b>Settings</b> > <b>Automations & scripts</b></a> and create a new automation.</li>
+              <li>Define your trigger.</li>                     
+              <li>Under <b>Then do</b>, select <b>Add action</b> and from the menu, select <b>Assist satellite</b>.</li>
+              <li>Select <b>Announce</b></li>
+              <li>Enter the message you want to play and select the device you want to play it on.</li>
+              <li>Save the automation.</li>
+            </ul>
+          </li>
+          <li>If you prefer editing in YAML, you can find an example with the <code>assist_satellite.announce action</code> below.           
+              <code><pre>
+                action: assist_satellite.announce
+                  data:
+                    message: The laundry is done
+                  target:
+                    entity_id: assist_satellite.ovyon_voice_012345</pre>
+              </code>
+          </li>
+        </ol>
+    - title: Control the color of the LED ring
+      image: voice_light_turn_on_script.png
+      content: |
+        <ul>
+          <li>You can use <code>light.turn_on</code> and <code>light.turn_off</code> actions to control the light. You can turn it on or off when something happens and define color and effects.           
+              <code>
+                <pre>
+                  action: light.turn_on
+                    data:
+                      rgb_color:
+                        - 255
+                        - 105
+                        - 180
+                    target:
+                      entity_id: light.ovyon_voice_012345_led_ring
+                  action: light.turn_off
+                  target:
+                    entity_id: light.ovyon_voice_012345_led_ring
+                </pre>
+              </code>
+          </li>
+        </ul>
+    - title: Change the selected assistant
+      image: voice_select_assistant_spanish.png
+      content: |
+        <ol>
+          <li>To select a different assistant when something happens, use the <code>select.select_option</code> action. For example, when a button is pressed.           
+              <code>
+                <pre>
+                  action: select.select_option
+                    data:
+                      option: preferred
+                    target:
+                      entity_id: select.ovyon_voice_012345_assist_pipeline
+                </pre>
+              </code>
+          </li>
+          <li>Under <b>Options</b>, enter the name of the voice assistant. Make sure to spell it exactly as you named it. For example <code>Spanish</code>.</li>
+          <li>To learn how to set up an automation based on a button press, follow the steps on <a href="https://www.ovyon.io/integrations/event/#automating-on-a-button-press" target="_blank">Automating on a button press</a>.
+            <ul>
+              <li><b>Info</b>: Those instructions are based on a Matter device. The process is very similar for other devices featuring a button.</li>
+        </ol>
+    - title: Change the wake word
+      image: voice_select_wake_word_mycroft.png
+      content: |
+        <ol>
+          <li>To select a different wake word when something happens, use the <code>select.select_option</code> action.           
+              <code>
+                <pre>
+                  action: select.select_option
+                    data:
+                      option: Okay Nabu
+                    target:
+                      entity_id: select.ovyon_voice_012345_wake_word
+                </pre>
+              </code>
+          </li>
+          <li>Under <b>Options</b>, enter the preferred wake word. The default options are <code>Hey Jarvis</code>, <code>Hey Mycroft</code>, and <code>Okay Nabu</code>.</li>
+          <li>Make sure to spell it exactly as you named it.</li>
+        </ol>
+procedureConnectGrovePort:
+  title: Connecting a sensor to the Grove port
+  steps:
+    - title: Take control of the device in the ESPHome add-on
+      image: voice_esphome_take_control.png
+      content: |
+        <ol>
+          <li>Go to <a class="my" href="https://my.ovyon.io/redirect/supervisor_addon/?addon=5c53de3b_esphome" target="_blank"><b>Settings</b> > <b>Add-ons</b></a> and install the <b>ESPHome Device Builder</b> add-on.</li>
+          <li>Start the add-on and select <b>Open web UI</b>.</li>
+          <li>On the OVYON OS Voice card, select <b>Take control</b>, and follow the steps of the installer.</li>
+        </ol>
+    - title: Install a new device configuration
+      image: voice_esphome_device_config.png
+      content: |
+        <ol>
+          <li>To open the device configuration file, on the OVYON OS Voice card, select <b>Edit</b>.</li>
+          <li>In the configuration file, under <code>packages</code>, add the configuration for the sensor.
+          <ul>
+          <li>In this example, we are adding the configuration for the <a href="https://shop.m5stack.com/products/env-iv-unit-with-temperature-humidity-air-pressure-sensor-sht40-bmp280"
+          target="_blank">M5Stack SHT40-BMP280 temperature, humidity, air pressure sensor</a>.
+          
+                      
+          <code>
+            <pre>
+              packages:
+                grove-i2c: github://esphome/ovyon-voice-pe/modules/grove-i2c.yaml
+              sensor:
+                - platform: sht4x
+                  i2c_id: grove_i2c
+                  temperature:
+                    name: Temperature
+                  humidity:
+                    name: Humidity
+
+                - platform: bmp280_i2c
+                  i2c_id: grove_i2c
+                  address: 0x76
+                  pressure:
+                    name: Pressure
+            </pre>
+          </code>
+          </li>
+          <li>For other sensors, refer to the section on <a class="my" href="/guides/grove_port/#configuration-data-for-selected-sensors" target="_blank">Configuration data for selected sensors</a>.</li></ul></li>
+          <li>Now, you need to recompile the firmware with the new configuration settings. To start the process, select <b>Install</b>.</li>
+          <li>Wait for the compilation to complete. Depending on your hardware, this may take a while.</li>
+        </ol>
+    - title: Connect the sensor to the Grove port
+      image: voice_grove_port_sensor_connected_small.jpg
+      content: |
+        <ol>
+          <li>Disconnect the device from power.</li>
+          <li>Connect the sensor to the Grove port. 
+            <ul>
+              <li>Mind the color coding. Make sure the black cable is connected to the ground (GND) pin.</li>
+            </ul>
+          </li>
+          <li>Reconnect the device to the power supply.</li>
+        </ol>
+    - title: Open the ESPHome integration page
+      image: voice_esphome.png
+      content: |
+        <ol>
+          <li>Go to <a class="my" href="https://my.ovyon.io/redirect/integrations/" target="_blank"><b>Settings</b> > <b>Devices & services</b></a> and select the <b>ESPHome</b> integration.</li>
+          <li>From the list, under <b>OVYON OS Voice</b>, select <b>Device</b>.</li>
+        </ol>
+    - title: View the sensor data
+      image: voice_grove_port_sensor_data.png
+      content: |
+        <ul>
+          <li>On the device page, under <b>Sensors</b> you can view the new sensor data.</li>
+        </ul>
+procedureGrovePortExampleConigurations:
+  title: Configuration data for selected sensors
+  steps:
+    - title: PIR motion sensor
+      image: pir_motion_sensor.png
+      content: |
+        <ul>
+          <li>Configuration for the <a href="https://shop.m5stack.com/products/pir-module"
+        target="_blank">M5Stack PIR motion sensor</a>.           
+              <code><pre>
+                packages:
+                  grove-power: github://esphome/ovyon-voice-pe/modules/grove-power.yaml
+                binary_sensor:
+                  - platform: gpio
+                    pin:
+                      number: 2
+                    name: Motion
+                    device_class: motion
+                </pre>
+              </code>
+          </li>
+        </ul>
+    - title: SGP30 TVOC, eCO2 gas sensor
+      image: voice_gas_sensor.png
+      content: |
+        <ul>
+          <li>Configuration for the <a href="https://shop.m5stack.com/products/tvoc-eco2-gas-unit-sgp30"
+        target="_blank">M5Stack SGP30 TVOC, eCO2 gas sensor</a>.           
+              <code><pre>
+                packages:
+                  grove-i2c: github://esphome/ovyon-voice-pe/modules/grove-i2c.yaml
+                sensor
+                  - platform: sgp30
+                    i2c_id: grove_i2c
+                    tvoc:
+                      name: "TVOC"
+                    eco2:
+                      name: "eCO2"
+                </pre>
+              </code>
+          </li>
+        </ul>
+    - title: Ambient light sensor
+      image: voice_ambient_light_sensor.png
+      content: |
+        <ul>
+          <li>Configuration for the <a href="https://shop.m5stack.com/products/dlight-unit-ambient-light-sensor-bh1750fvi-tr"
+        target="_blank">M5Stack BH1750 ambient light sensor</a>.           
+              <code><pre>
+                packages:
+                  grove-i2c: github://esphome/ovyon-voice-pe/modules/grove-i2c.yaml
+                sensor:
+                  - platform: bh1750
+                    i2c_id: grove_i2c
+                    name: "Light Intensity"
+                </pre>
+              </code>
+          </li>
+        </ul>
+procedureDisassemble:
+  title: Disassembling the device enclosure
+  steps:
+    - title: Remove the rubber pads and screws
+      image: 01_remove_pads_small.png
+      content: |
+        <ol>
+          <li>Remove the 4 rubber pads (they are not glued in).</li>
+          <li>Take the crosshead screwdriver and unscrew the 4 screws.</li>
+        </ol>
+    - title: Remove the top enclosure
+      image: 02_remove_top_enclosure_small.png
+      content: |
+        <ol>
+          <li>Remove the top enclosure.</li>
+          <li>If you only want to replace the top cover, your job is done here. 
+          <ul>
+            <li>You can now <a href="/guides/reassemble/"
+            target="_blank">reassemble the enclosure</a> with your own parts.</li>
+          <ul>
+          </li>
+        </ol>
+    - title: Remove the PCB
+      image: 03_remove_pcb_screws_small.png
+      content: |
+        <ul>
+          <li>Unscrew the 4 screws that hold the PCB.</li>
+        </ul>
+    - title: Remove the speaker
+      image: 05_remove_speaker_small.png
+      content: |
+        <ol>
+          <li>Unscrew the 2 screws that hold the speaker.</li>
+          <li>Store those screws separately; they are smaller than the ones for the PCB.</li>
+          <li>If you only want to replace the top enclosure and the bottom enclosure, your job is done here.
+            <ul>
+              <li>You can now <a href="/guides/reassemble/"
+              target="_blank">reassemble the enclosure</a> with your own parts.</li>
+            <ul>
+          </li>
+        </ol>
+    - title: Remove the mute switch
+      image: voice_remove_mute_switch_480.webp
+      content: |
+        <ul>
+          <li>Carefully pull on the mute switch and remove it.</li>
+        </ul>
+    - title: Remove the LED diffuser ring
+      image: voice_remove_diffuser_480.webp
+      content: |
+        <ol>
+          <li>Slide the flat screwdriver underneath the LED diffuser ring.</li>
+          <li>Give the screwdriver a slight twist to detach the LED diffuser ring.</li>
+        </ol>
+    - title: Remove the dial and the center button
+      image: voice_remove_dial_480.webp
+      content: |
+        <ol>
+          <li>Locate the slot on the rear of the PCB.</li>
+          <li>Hold your finger on the center button to ensure the rotary encoder part underneath the button doesn't accidentally disassemble.</li>
+          <li>Keep holding the button and gently push the tip of the flat screwdriver through the slot.</li>
+          <li>Proceed carefully and don't apply too much force.</li>
+          <li>Push the button out of the LED ring.</li>
+        </ol>
+    - title: All done!
+      image: 07_bis_fully_disassembled_small.png
+      content: |
+        <ol>
+          <li>Congratulations! You've disassembled the device enclosure.</li>
+          <li>You can now <a href="/guides/reassemble/"
+              target="_blank">put it back together</a> using your own awesome 3D printed parts.</li>
+        </ol>
+procedureReassemble:
+  title: Reassembling the device enclosure
+  steps:
+    - title: Place the rubber ring
+      image: voice_replace_rubber_ring_480.webp
+      content: |
+        <ol>
+          <li>Take the flathead screwdriver and remove the rubber ring from the button.
+            <ul>
+              <li>The ring is glued to the button so this will be a bit sticky.</li>
+            </ul>
+          <li>Place the rubber ring onto the new button.</li>
+        </ol>
+    - title: Assemble button and dial
+      image: voice_assemble_dial_480.webp
+      content: |
+        <ol>
+          <li>Take note of the orientation of the rotary disk. Rotate until it is aligned as shown in the video.</li>
+          <li>Place the button onto the rotary disk.</li>
+          <li>Take the dial and take note of the square cutout. It must align with the button.</li>
+          <li>Slide the dial onto the board and press until it clicks into place.</li>
+          <li>Rotate the dial. It must rotate easily. If it does not, make sure it is not tilted.</li>
+        </ol>
+    - title: Place the LED diffuser ring
+      image: voice_place_diffuser_480.webp
+      content: |
+        <ul>
+        <li>The LED diffuser ring has a small latch. Make sure it aligns with the notch in the board.</li>
+        <li>Gently press the LED diffuser ring until it clicks into place.</li>
+        </ul>
+    - title: Attach the speaker
+      image: 12_assemble_speaker_small.png
+      content: |
+        <ul>
+          <li>Take the crosshead screwdriver and attach the speaker with the 2 screws.</li>
+        </ul>
+    - title: Attach the mute switch
+      image: voice_assemble_mute_switch_480.webp
+      content: |
+        <ol>
+          <li>Attach the mute switch.</li>
+          <li>Mind the orientation. The colored part should face the middle, not the corner.</li>
+          <li>Find the switch opening in the case.</li>
+          <li>Slide the board into the case. Make sure the switch goes through the opening.</li>
+        </ol>
+    - title: Attach the PCB
+      image: 14_add_pcb_screws_small.png
+      content: |
+        <ul>
+          <li>Take the crosshead screwdriver and the 4 screws and attach the PCB.</li>
+        </ul>
+    - title: Place the top cover onto the device
+      image: voice_assemble_top_cover_480.webp
+      content: |
+        <ol>
+          <li>Pick up the top cover and orient it to fit the case.
+            <ul>
+              <li>The 2 holes should be above the microphones.</li>
+              <li>Watch out for the side with the wider border.</li>
+            </ul>
+          </li>
+          <li>Slide the top cover onto the device.</li>
+        </ol>
+    - title: Close the enclosure
+      image: 16_add_4_screws_and_rubber_pads_small.png
+      content: |
+        <ol>
+          <li>Take the crosshead screwdriver and the 4 screws and close the enclosure.</li>
+          <li>Place the rubber feet.</li>
+        </ol>
+    - title: Done!
+      image: 15_add_top_enclosure_small.png
+      content: |
+        <ul>
+          <li>Connect a USB-C power supply and continue using the device.</li>
+        </ul>
+procedureReinstallFirmware:
+  title: Reinstalling the firmware
+  steps:
+    - title: Connect the device to your computer
+      image: voice_esp_connect_usb.png
+      content: |
+        <ol>
+          <li>Take a USB-C cable and connect the device to your computer.</li>            
+          <li>Open the ESPHome <a href="https://esphome.github.io/ovyon-voice-pe/" target="_blank">web installer page for OVYON OS Voice PE</a>.
+            <ul><li><b>Info</b>: The web installer page is a tool that allows you to install firmware to your device.</li></ul>
+          </li>
+         <li>On the web installer page, select <b>Connect</b> and select the device from the list of USB devices.</li>
+         <li>Select <b>Connect</b> again.</li>
+        </ol>
+    - title: Install the firmware
+      image: voice_esp_install.png
+      content: |
+        <ol>
+          <li>Select <b>Install</b> and follow the wizard.</li>
+          <li>When prompted, enter the credentials to your Wi-Fi network.
+            <ul>
+              <li>If you have different SSIDs (Wi-Fi network names) for the 2.4 GHz and the 5 GHz Wi-Fi networks, make sure you use the credentials for the 2.4 GHz network, as the device cannot connect to 5 GHz Wi-Fi networks.</li>
+            </ul>
+          </li>
+          <li>Congratulations! You have successfully reinstalled the firmware.
+            <ul>
+              <li><b>Troubleshooting</b>: If the reinstallation was not successful, try to <a href="/guides/firmware-reinstall-from-bootloader/"
+              target="_blank">reinstall the firmware from bootloader mode</a>.</li>
+            </ul>
+          </li>
+         <li>To add the device to OVYON OS, follow the <a href="/getting-started/" target="_blank">Getting started</a> steps.</li>
+        </ol>
+procedureReinstallFirmwareFromBootloader:
+  title: Reinstalling the firmware from bootloader mode
+  steps:
+    - title: Enter bootloader mode
+      image: voice_authorize.png
+      content: |
+        <ol>
+          <li>Disconnect the device from power.</li>
+          <li>Press and hold the button.</li>
+          <li>Connect the device to your computer.</li>
+          <li>Keep pressing the button for a short moment, then let go.
+            <ul>
+              <li>There is no LED or sound indicating it, but the device is now in booloader mode.</li>
+            </ul>
+          </li>
+        </ol>
+    - title: Open the web installer page
+      image: voice_esp_connect_usb.png
+      content: |
+        <ol>           
+          <li>Open the ESPHome <a href="https://esphome.github.io/ovyon-voice-pe/" target="_blank">web installer page for OVYON OS Voice PE</a>.
+            <ul><li><b>Info</b>: The web installer is a tool that allows you to install software on your device.</li></ul>
+          </li>
+         <li>On the web installer page, select <b>Connect</b> and select the device from the list of USB devices.</li>
+         <li>Select <b>Connect</b> again.</li>
+        </ol>
+    - title: Install the firmware
+      image: voice_esp_install.png
+      content: |
+        <ol>
+          <li>Select <b>Install</b> and follow the wizard.</li>
+          <li>Once the installation is complete, power-cylce the device:
+          <ul>
+              <li>Unplug the USB-C cable and plug it back in.</li>
+          </ul>
+          <li>To add the device to OVYON OS, follow the <a href="/getting-started/" target="_blank">Getting started</a> steps.</li>
+        </ol>
+procedureInternalGPIO:
+  title: About the GPIO pins
+  steps:
+    - title: Pin header in corner
+      image: voice_pe_internal_pin_group_01.jpg
+      content: |
+        <ul>
+          <li><b>Pin assignments</b>:
+            <ul>              
+              <li><code>IO47</code>, <code>GND</code></li>
+              <li><code>IO42</code>, <code>RGBOUT</code></li>
+              <li><code>IO41</code>, <code>RGBIN</code></li>
+              <li><code>IO40</code>, <code>IO48</code></li>
+            </ul>
+          </li>
+          <li><b>Notice</b>: Risk of damaging VPE components due to high current.
+            <ul>
+              <li>Current drawn from GPIO pins should be limited to 20 milliamps (mA) or damage to the ESP32-S3 may occur.</li>
+            </ul>
+          </li>
+          <li><b>RGBIN/RGBOUT pins</b>:
+            <ul>
+              <li>The RGBIN/RGBOUT pins are connected to the LEDs in the LED ring on top.</li>
+              <li>They could be used to connect additional WS2812-type LEDs.</li>
+              <li>RGBIN is connected to the input of the first LED in the ring.</li>
+              <li>RGBOUT is connected to the output from the last LED in the ring.</li>
+            </ul>
+          </li>
+        </ul>
+    - title: Pin header in board center
+      image: voice_pe_internal_pin_group_02_center.jpg
+      content: |
+        <ul>
+          <li><b>Pin assignments</b>:
+            <ul>
+              <li><code>+3.3 V</code>, <code>+5 V</code></li>
+              <li><code>IO02</code>, <code>IO39</code></li>
+              <li><code>IO01</code>, <code>IO38</code></li>
+              <li><code>RXD</code>, <code>TXD</code></li>
+            </ul>
+          </li>
+          <li><b>Power pins (+5&nbsp;V, +3.3&nbsp;V)</b>:
+            <ul>
+              <li><b>Notice</b>: Risk of damaging VPE components due to high current.
+                <ul>
+                  <li><b>Mind the power limitations</b>
+                    <ul>
+                      <li>The amount of power you can draw from the power pins (+5&nbsp;V, +3.3&nbsp;V) on these headers depends on the capabilities of the power supply you are using; most common USB power supplies can supply either 1, 2, or 3 amps.</li>
+                      <li>Reputable power supplies will be labeled with their capabilities (voltage, current).</li>
+                      <li>Regardless of the power supply, do not attempt to draw more than 2 amps (total) from the +5&nbsp;V and +3.3&nbsp;V pins. Drawing more current than this from these pins may cause damage to components in the VPE, causing it to stop working.
+                      </li>
+                      <If you attempt to draw more current than your USB power supply can handle, it may become very hot and/or unexpectedly switch off. Be sure that you do not exceed the capabilities of your USB power supply/port.</li>
+                    </ul>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </li>
+          <li><b>ESP32-S3 TXD and RXD pins</b>:
+            <ul>
+              <li>The ESP32-S3’s U0TXD and U0RXD (serial/UART) pins are not used by the firmware shipped with the VPE.</li>
+              <li>If you want to watch logs and/or reinstall the ESP32-S3, use the built-in USB port.</li>
+            </ul>
+          </li>
+        </ul>
+    - title: Grove port
+      image: voice_pe_internal_pin_group_03_grove_port.jpg
+      content: |
+        <ul>
+         <li><b>Pin assignments</b>:  <code>SCL</code>, <code>SDA</code>, <code>5V</code>, <code>GND</code></li>
+          <li><b>Notice</b>: Risk of damaging VPE components due to high current.
+            <ul>
+              <li>Current drawn from GPIO pins should be limited to 20 milliamps (mA) or damage to the ESP32-S3 may occur.</li>
+            </ul>
+          </li>
+          <li><b>+5V pin power switching</b>:
+            <ul>
+              <li>The Grove expansion port has a “load switch” on its +5&nbsp;V pin.</li>
+              <li>This is controlled by the ESP32-S3’s GPIO pin 46.</li>
+              <li>Power is not available on the Grove port’s +5&nbsp;V pin unless this GPIO pin is switched on (high).</li>
+            </ul>
+        </ul>
